@@ -1,0 +1,5 @@
+{
+  "name": "JP Real Estate",
+  "description": "Homes, commercial spaces and real estate services in Bengaluru.",
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
